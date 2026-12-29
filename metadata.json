@@ -1,0 +1,6 @@
+{
+  "name": "EAP Masterclass — Ultra Edition",
+  "description": "Interactive English for Academic Purposes (EAP) teaching and study platform featuring 22 topic modules, 8 offline audio-visual studios, Final Exams Practice Studio, 19 classroom tools, 36 games, 5 design systems, and 14 color themes. Created by Fani.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
